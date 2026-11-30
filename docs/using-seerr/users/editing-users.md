@@ -1,10 +1,10 @@
 ---
-title: Editing Users
+title: Editing Users sammy 
 description: Edit user settings and permissions.
 sidebar_position: 3
 ---
 
-# Editing Users
+# Editing Users sammy
 
 From the **User List**, you can click the **Edit** button to modify a particular user's settings.
 
