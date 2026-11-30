@@ -1,5 +1,5 @@
 ---
-title: Owner Account
+title: Owner Account 
 description: Your owner account is the primary account for managing Seerr.
 sidebar_position: 1
 ---
